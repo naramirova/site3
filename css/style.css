@@ -1,0 +1,23 @@
+:root {
+
+}
+header { 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    height: 100vh;
+    background: url('../img/headerbg.jpg') center/cover;
+}
+
+/*  D E S K T O P   V E R S I O N  */
+@media only screen and (min-width: 768px) {
+    nav { 
+        display: flex;
+        justify-content: space-between;
+    }
+    menu { 
+        display: flex;
+        order: -1;
+    }
+}
